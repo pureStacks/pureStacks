@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Hussein Popoola Kehinde
+# 👋 Hi, I'm Hussein Kehinde Popoola
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=00C8FF&width=850&lines=Full-Stack+Web+%26+Mobile+Engineer;JavaScript+%26+TypeScript+Developer;React+%26+React+Native+Developer;Building+Web+%26+Mobile+Applications;Learn.+Build.+Test.+Innovate.)
 
